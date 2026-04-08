@@ -1,0 +1,16 @@
+2026-04-08 15:33:35 [main] INFO  api.test.UserTest - User Creating
+2026-04-08 15:33:38 [main] INFO  api.test.UserTest - User Created
+2026-04-08 15:33:38 [main] INFO  api.test.UserTest - User get
+2026-04-08 15:33:39 [main] INFO  api.test.UserTest - User get done
+2026-04-08 15:33:39 [main] INFO  api.test.UserTest - User update 
+2026-04-08 15:33:41 [main] INFO  api.test.UserTest - User updated 
+2026-04-08 15:33:41 [main] INFO  api.test.UserTest - User deleting 
+2026-04-08 15:33:42 [main] INFO  api.test.UserTest - User deleted
+2026-04-08 15:54:11 [main] INFO  api.test.UserTest - User Creating
+2026-04-08 15:54:14 [main] INFO  api.test.UserTest - User Created
+2026-04-08 15:54:14 [main] INFO  api.test.UserTest - User get
+2026-04-08 15:54:15 [main] INFO  api.test.UserTest - User get done
+2026-04-08 15:54:15 [main] INFO  api.test.UserTest - User update 
+2026-04-08 15:54:17 [main] INFO  api.test.UserTest - User updated 
+2026-04-08 15:54:17 [main] INFO  api.test.UserTest - User deleting 
+2026-04-08 15:54:18 [main] INFO  api.test.UserTest - User deleted
