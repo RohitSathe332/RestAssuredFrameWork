@@ -14,3 +14,11 @@
 2026-04-08 15:54:17 [main] INFO  api.test.UserTest - User updated 
 2026-04-08 15:54:17 [main] INFO  api.test.UserTest - User deleting 
 2026-04-08 15:54:18 [main] INFO  api.test.UserTest - User deleted
+2026-04-08 20:01:08 [main] INFO  api.test.UserTest - User Creating
+2026-04-08 20:01:11 [main] INFO  api.test.UserTest - User Created
+2026-04-08 20:01:11 [main] INFO  api.test.UserTest - User get
+2026-04-08 20:01:13 [main] INFO  api.test.UserTest - User get done
+2026-04-08 20:01:13 [main] INFO  api.test.UserTest - User update 
+2026-04-08 20:01:15 [main] INFO  api.test.UserTest - User updated 
+2026-04-08 20:01:15 [main] INFO  api.test.UserTest - User deleting 
+2026-04-08 20:01:16 [main] INFO  api.test.UserTest - User deleted
